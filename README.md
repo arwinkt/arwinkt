@@ -1,170 +1,33 @@
-<div align="center">
+![Arwind | AI automation and internal tools](./signal.png)
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0a0a1a,30:1a0a3a,60:0d1b4b,100:0a2a4a&height=280&section=header&text=Arwind&fontSize=90&fontColor=e8e0ff&fontAlignY=42&desc=Founder%20%E2%80%A2%20Builder%20%E2%80%A2%20Brisbane%2C%20Australia&descAlignY=62&descSize=18&descColor=8b9cc8&animation=fadeIn)
+I got into Python while running an online store. Checking orders, tracking shipments and looking for spikes in ad costs meant opening the same tabs every morning. I started writing tools to tell me **what changed and what needed my attention**.
 
-</div>
+Today I study IT at QUT and build AI workflows and internal software. I’m interested in roles where I can work directly with the people who use what I build. [Connect on LinkedIn ↗](https://www.linkedin.com/in/arwind-kalai-570b062b0/)
 
-<br/>
+## Building on Hermes Agent
 
-<div align="center">
+I run my own setup on top of [Hermes Agent](https://hermes-agent.nousresearch.com/). One problem with a quiet assistant is that it’s hard to tell whether everything is fine or a scheduled job has stopped running.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=800&color=8B7FCC&center=true&vCenter=true&multiline=true&width=620&height=80&lines=Building+AI+agents+that+run+in+production;Founder+%7C+22+%7C+Brisbane+%F0%9F%87%A6%F0%9F%87%BA;Skills+over+credentials.+Always.)](https://git.io/typing-svg)
+**I built a status view.** My [dashboard changes](https://github.com/arwinkt/hermes-dashboard/pull/1/files) bring connection status, scheduled jobs and available tools into one screen. I wrote a typed TypeScript client for the gateway and added React components to an existing open-source dashboard.
 
-</div>
+**I made the work repeatable.** I put together [12 reusable skills](https://github.com/arwinkt/hermes-skills-public/tree/master/skills) for planning, debugging, code review and project memory. The [debugging workflow](https://github.com/arwinkt/hermes-skills-public/blob/master/skills/systematic-debugging/SKILL.md), for example, asks the agent to reproduce a failure before proposing a fix.
 
----
+**I decide where the agent stops.** I connect tools through MCP and APIs, keep project context in Obsidian and use local models for scheduled tasks. My email workflow can prepare a reply, but a person decides whether to send it.
 
-### Who I am
+## Selected work
 
-22 year old founder building in Brisbane.
+**E-commerce operations** · Past venture<br>
+I built command-line tools for Shopify, shipment tracking and ad reporting. Scheduled checks flagged changes in customer acquisition costs so I could investigate before changing a campaign.
 
-Picked up coding to solve my own problems — built an e-commerce business, needed automation, taught myself what I needed as I went. Started with Python scripts, ended up running 12 AI agents in production.
+**[QUT Student Toolkit](https://github.com/arwinkt/qut-student-toolkit)** · Python, Playwright<br>
+Organises a student’s own course materials into a local library with assessment reports and timestamped lecture captions. [See the sync tests](https://github.com/arwinkt/qut-student-toolkit/blob/master/tests/test_sync.py).
 
-Now studying a **Diploma of IT → Bachelor of CS** at QUT while shipping real software on the side. The degree is the foundation. The agents are the ceiling.
+**[Panic Day Slideshow](https://github.com/arwinkt/panic-day-slideshow)** · Python<br>
+Turns a presentation plan and supporting evidence into an offline deck, a timed script and practice questions. [Try the example plan](https://github.com/arwinkt/panic-day-slideshow/blob/main/examples/plan.json).
 
-**2× Gold Medalist — APU Federation Powerlifting** 🏋️
+**Aster** · React, TypeScript, Tauri · Private prototype<br>
+A local-first study planner. I’m working on making upcoming deadlines easy to see without flipping through calendar weeks.
 
-**Stack:** Python · JavaScript · Node.js · Rust · PostgreSQL · Playwright · Cloudflare · Tauri · Three.js · Shopify
+## A problem I’d love to work on
 
----
-
-### What I've Built
-
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-
-**🧠 Aether**
-
-Brain-inspired desktop app.
-9-region cognitive model.
-Built on Tauri + Three.js.
-The actual second brain.
-
-`Tauri` `Three.js` `Rust`
-
-</td>
-<td width="33%" valign="top" align="center">
-
-**⚡ EverMetric**
-
-DTC health product business.
-12 autonomous AI agents
-running ops 24/7.
-Live and profitable.
-
-`Shopify` `Meta Ads` `Python`
-
-</td>
-<td width="33%" valign="top" align="center">
-
-**🤖 Hermes Desk**
-
-Personal agentic OS.
-Multi-platform gateway,
-Obsidian second brain,
-live agent dashboard.
-
-`Python` `Node.js` `Obsidian`
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top" align="center">
-
-**🎙️ AI Voice Agents**
-
-Voice agent business.
-Real workflows automated
-with conversational AI.
-Currently building.
-
-`LLMs` `Voice` `Automation`
-
-</td>
-<td width="33%" valign="top" align="center">
-
-**🎓 QUT Toolkit**
-
-Bypassed admin-blocked APIs
-at my own university.
-Canvas + Outlook automated.
-Open-sourced for everyone.
-
-`Python` `Playwright` `EWS`
-
-</td>
-<td width="33%" valign="top" align="center">
-
-**🛸 Hermes Skills**
-
-9 production-tested skills
-for AI agent workflows.
-TDD, debugging, planning,
-Kanban, second brain.
-
-`Markdown` `Hermes` `AI`
-
-</td>
-</tr>
-</table>
-
----
-
-### 📡 Open Source
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🧩 hermes-skills-public</h3>
-      <p align="center">
-        Battle-tested skills for Hermes Agent.<br/>
-        Built in production, not toy examples.<br/><br/>
-        TDD &nbsp;·&nbsp; Systematic debugging &nbsp;·&nbsp; Subagent dev<br/>
-        Pre-commit code review &nbsp;·&nbsp; Spike experiments<br/>
-        Kanban orchestration &nbsp;·&nbsp; Obsidian second brain<br/>
-        Paperclip AI on Windows
-      </p>
-      <p align="center">
-        <a href="https://github.com/arwinkt/hermes-skills-public">
-          <img src="https://img.shields.io/badge/View_Repo-0a0a1a?style=for-the-badge&logo=github&logoColor=8b7fcc&labelColor=1a1a3a"/>
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🎓 qut-student-toolkit</h3>
-      <p align="center">
-        Automate uni when the official tools<br/>
-        are admin-locked.<br/><br/>
-        Canvas CLI via Playwright cookie auth<br/>
-        Outlook via EWS + device code OAuth<br/>
-        PDF · PPTX · DOCX → searchable markdown<br/>
-        Image analysis via Claude Vision
-      </p>
-      <p align="center">
-        <a href="https://github.com/arwinkt/qut-student-toolkit">
-          <img src="https://img.shields.io/badge/View_Repo-0a0a1a?style=for-the-badge&logo=github&logoColor=4a9eff&labelColor=1a1a3a"/>
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-<div align="center">
-
-### 📬 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a1a?style=for-the-badge&logo=linkedin&logoColor=4a9eff&labelColor=1a1a3a)](https://www.linkedin.com/in/arwind-kalai-570b062b0/)
-[![GitHub](https://img.shields.io/badge/GitHub-0a0a1a?style=for-the-badge&logo=github&logoColor=8b7fcc&labelColor=1a1a3a)](https://github.com/arwinkt)
-
-*Building things that ship. Brisbane 🇦🇺*
-
-</div>
-
-<div align="center">
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0a2a4a,40:1a0a3a,70:0d1b4b,100:0a0a1a&height=140&section=footer)
-
-</div>
+If someone on your team spends Friday afternoon collecting numbers from five tabs to write the same report, [show me the steps](https://www.linkedin.com/in/arwind-kalai-570b062b0/). I’d start with last Friday’s report, automate one section and compare the two before anyone relies on it.
